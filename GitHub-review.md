@@ -1,1 +1,1 @@
-See [GitHub review](documentation/github_review.md) document if you want to see GitHub review results.
+See [GitHub review](https://github.com/dcernat/wfh/documentation/github_review.md) document if you want to see GitHub review results.
