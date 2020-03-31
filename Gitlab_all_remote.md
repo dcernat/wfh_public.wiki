@@ -1,1 +1,1 @@
-See [GitHub All Remote](https://github.com/dcernat/wfh/blob/master/docs/gitlab_all_remote.pptx) presentation.
+See [GitHub All Remote](https://github.com/dcernat/wfh_public/blob/master/docs/gitlab_all_remote.md) presentation.
