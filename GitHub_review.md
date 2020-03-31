@@ -1,1 +1,1 @@
-See [GitHub review](https://github.com/dcernat/wfh/blob/master/documentation/github_review.md) document from the private repository if you want to see GitHub review results.
+See [GitHub review](https://github.com/dcernat/wfh_public/blob/master/docs/github_review.md) document if you want to see GitHub review results.
