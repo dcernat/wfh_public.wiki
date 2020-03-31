@@ -1,4 +1,4 @@
-This space is dedicated for documenting Work from home initiative.
+This space was created only to test [wiki](https://github.com/dcernat/wfh_public/wiki) and [pages](https://dcernat.github.io/wfh_public/) features.
 
 # Pages
 
